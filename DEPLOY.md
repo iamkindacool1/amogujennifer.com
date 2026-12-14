@@ -17,8 +17,8 @@ Plain HTML/CSS/JS. No build step. Every page is a file you can open and edit.
 Live at https://amogujennifer.com from github.com/iamkindacool1/amogujennifer.com (GitHub Pages, main branch).
 Pushing to main redeploys in about a minute.
 
-v4 (Dec 14 2026): editorial look, and the home page is a book you flip through
-(cherry cloth cover, SEYA picnic-blanket endpaper, deal-tombstone cards).
+v4 (Dec 14 2026): old-map look (IM Fell English + EB Garamond, parchment, sepia), and the home page is a book you flip through
+(leather cover, a hand-drawn chart inside the cover, wax-sealed deal cards). All the words are in COPY.md.
 To edit a book page, find its <section class="pg" ...> in index.html. Keep each page's
 content short: every page is a fixed size. To change a job, edit its <article class="job">
 in experience.html and its tombstone in index.html.
