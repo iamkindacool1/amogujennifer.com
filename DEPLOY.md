@@ -2,23 +2,26 @@
 
 Plain HTML/CSS/JS. No build step. Every page is a file you can open and edit.
 
-    index.html        home
-    experience.html   work (every job, plus MLT, V2WS, volunteering, school + skills)
+    index.html        home: the flip-through book (each page is a <section class="pg">)
+    experience.html   work (timeline, every job, Recalc, MLT, V2WS, volunteering, school + skills)
     venture.html      SEYA
     notes.html        what I learned at each job, plus books and podcasts
     now.html          Spotify + pods + off the clock
     colophon.html     how this was made
     styles.css        all styling (colors at the top, night mode under [data-theme="night"])
-    main.js           day/night toggle, scroll-in, footer year
-    assets/           resume PDF, SEYA photos, og.jpg (the link preview image)
+    main.js           day/night toggle, ⌘K quick-jump, copy email, Nashville clock, scroll-in
+    book.js           the page-turning book on the home page
+    assets/           SEYA photos, og.jpg (the link preview image). No resume on the site.
     CNAME             tells GitHub Pages which domain this is
 
 Live at https://amogujennifer.com from github.com/iamkindacool1/amogujennifer.com (GitHub Pages, main branch).
 Pushing to main redeploys in about a minute.
 
-v3 (Sep 30 2026): sky / grass / crayon / old-Mac look. The drawings (clouds, hills, crayon
-doodles, pixel icons) are inline SVG inside each page. To change a job, edit the matching
-<article class="job"> in experience.html and the card in index.html.
+v4 (Dec 14 2026): editorial look, and the home page is a book you flip through
+(cherry cloth cover, SEYA picnic-blanket endpaper, deal-tombstone cards).
+To edit a book page, find its <section class="pg" ...> in index.html. Keep each page's
+content short: every page is a fixed size. To change a job, edit its <article class="job">
+in experience.html and its tombstone in index.html.
 
 ## Preview locally
 
