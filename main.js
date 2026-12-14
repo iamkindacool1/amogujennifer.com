@@ -16,7 +16,7 @@
       b.setAttribute('aria-pressed', night ? 'true' : 'false');
     });
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', night ? '#12110F' : '#F3EEE5');
+    if (meta) meta.setAttribute('content', night ? '#0D0D0E' : '#F4F3EF');
   }
   function toggleTheme() { setTheme(root.getAttribute('data-theme') === 'night' ? 'day' : 'night'); }
   syncTheme();
@@ -45,7 +45,8 @@
   /* ---------- ⌘K quick-jump ---------- */
   var here = location.pathname.replace(/\/index\.html$/, '/');
   var cmds = [
-    { t: 'Home: the book', s: 'page', go: '/' },
+    { t: 'Home', s: 'page', go: '/' },
+    { t: 'The book', s: 'page', go: '/book.html' },
     { t: 'Work', s: 'page', go: '/experience.html' },
     { t: 'SEYA', s: 'page', go: '/venture.html' },
     { t: 'Notes', s: 'page', go: '/notes.html' },

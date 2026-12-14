@@ -4,18 +4,64 @@ Rewrite anything here, then paste it back to me, or point Codex at the HTML file
 Book pages are a fixed size, so keep book-page text about as long as it is now.
 Your email shows up as __EMAIL__ until you fill it in.
 
-## Home: the book (each ### is one page of the book)
+## Home
 File: `index.html`
 
 - **Browser tab title:** Jennifer Amogu
 - **Search/preview description:** Jennifer Amogu. Econ and HOD at Vanderbilt, class of 2029. Investment banking fall analyst at First Analysis, and co-founder of the clothing brand SEYA.
 
+- **Tag on the green mat:** Say hi 👋
+- **Tag on the green mat:** Recruiting for summer 2027
+- **Tag on the green mat:** Flip through the book 📖
+- **Tag on the green mat:** Vanderbilt’29
+- **Heading:** Hi, I’m Jennifer. I study econ at Vanderbilt, work in investment banking at First Analysis, and co-founded SEYA.
+- **Button:** See my work
+- **Bottom-left of mat:** Let’s talk Copy my email
+- **Listening pill:** Currently listening to Jen’s playlist Play
+- **Heading:** Right now
+- **Text:** Updated December 14, 2026.
+- **Card:** work First Analysis IB fall analyst since October. Mostly cybersecurity so far: market sizing, public comps, and a lot of recent acquisitions.
+- **Card:** training Recalc Finance Accelerator Fall 2026 cohort. Building three-statement models from a blank sheet and presenting buyout cases to PE investors.
+- **Card:** fellowship MLT Career Prep Fellow since September. Coaching, mentors, and a lot of case practice.
+- **Card:** next Summer 2027 Recruiting for investment banking and private equity internships.
+- **Heading:** The deal sheet
+- **Text:** When a deal closes, banks hand out acrylic “deal toys.” These are mine.
+- **Deal card:** First Analysis | IB Fall Analyst | Cybersecurity market sizing, comps, and M&A research | Oct 2026– Chicago
+- **Deal card:** Integrus Partners | IB Summer Analyst | Sale of a physician practice to a PE-backed platform | Jul–Sep 2026 Dallas
+- **Deal card:** Alden Advisors | IB Summer Analyst | Buyer mapping and CIM pages on two sell-side deals | Jun–Jul 2026 Dallas
+- **Deal card:** Dallas Venture Capital | VC Analyst Intern | KPIs for six B2B SaaS companies and two IC memos | Apr–Jun 2026 Dallas
+- **Deal card:** EverGold Search Fund | PE Analyst Intern | Screened 200+ lower-middle-market businesses | Nov 2025–Mar 2026 Los Angeles
+- **Deal card:** SEYA | Co-Founder | Clothing brand, six figures in year-one sales | Jun 2025–Jul 2026 Dallas
+- **Text:** What I actually did at each one
+- **Heading:** SEYA ✱
+- **Text:** The clothing brand I co-founded the summer after high school, at 17. We sold online, mostly through college students posting about us.
+- **Text:** I owned pricing, vendors, and planning each drop, and built the software we used to run our creator program. Other brands ended up using it too.
+- **Stat:** 6 figs in sales, year one
+- **Stat:** 6.1M audience reach
+- **Stat:** 10+ campuses, US + Canada
+- **Button:** The SEYA story
+- **Heading:** Why finance?
+- **Text:** Running SEYA meant looking at our numbers every week: margins, cash, what to reorder and when. I started caring more about those questions than about the clothes. What is a business worth, and which decisions actually change that?
+- **Text:** So I started interning at places that answer that for a living: a search fund, then a VC firm, then investment banks. I still really like it. Right now I want to get very good at the modeling and diligence work. Long term, I’m most interested in private investing, where you get close to the actual business.
+- **Footer:** Let’s talk LinkedIn
+- **Footer:** Econ + HOD at Vanderbilt. Banking, a clothing brand, and a lot of waffles.
+- **Footer:** Send email __EMAIL__
+- **Keyboard keys spell:** JENNIFER
+- **Text:** try typing my name
+
+## The book (each ### is one page of the book)
+File: `book.html`
+
+- **Browser tab title:** The book · Jennifer Amogu
+- **Search/preview description:** Jennifer Amogu. Econ and HOD at Vanderbilt, class of 2029. Investment banking fall analyst at First Analysis, and co-founder of the clothing brand SEYA.
+
 ### Page: Cover
-- **Text:** the atlas of Jennifer Amogu
+- **Text:** the collected Jennifer Amogu
 - **Text:** Econ + HOD, Vanderbilt’29. Banking, a clothing brand, and a lot of waffles.
 
 ### Page: Inside cover
-- **Map labels:** Los Angeles | EverGold Search Fund | Dallas | home · SEYA, DVC, Alden, Integrus | Nashville | Vanderbilt | Chicago | First Analysis | PACIFIC | scale of miles, roughly | a chart of | Where the Work Has Been | anno 2025 – 2026
+- **Label:** ex libris
+- **Text:** The endpaper is the picnic blanket from SEYA’s first shoot.
 
 ### Page: Hello (p. 2)
 - **Label:** Vol. IV · updated Dec 2026
@@ -81,7 +127,7 @@ File: `index.html`
 - **Button:** What I actually did at each one
 
 ### Page: Plate II (p. 9)
-- **Photo caption:** Plate II The yellow set, from the summer shoot.
+- **Photo caption:** Plate II The yellow set, on the blanket from the endpaper.
 
 ### Page: SEYA (p. 10)
 - **Label:** Chapter IV · co-founded June 2025
@@ -143,6 +189,7 @@ File: `experience.html`
 - **Heading:** The work.
 - **Intro:** Where I've worked, newest first, in plain English, plus what I took away from each job.
 - **Dates:** Oct 2026 – now
+- **Tag on the green mat:** current
 - **Heading:** First Analysis
 - **Role:** Investment Banking Fall Analyst
 - **Text:** I started in October and work alongside classes. First Analysis is an investment bank and venture investor in Chicago that works with growth companies. So far most of my work has been in cybersecurity.
@@ -327,11 +374,12 @@ File: `colophon.html`
 - **Heading:** Read me.
 - **Intro:** A short note on how this site was built and where AI helped.
 - **Label:** versions
-- **Heading:** Four so far.
+- **Heading:** Five so far.
 - **Version:** v1 Jul 2026 Built in Lovable.
 - **Version:** v2 Sep 2026 Plain HTML and CSS written with Claude Code, so I could actually see and change the code.
 - **Version:** v3 Sep 30, 2026 Sky, grass, crayon doodles, old-Mac windows, and pixel icons, from five reference pictures I picked.
-- **Version:** v4 Dec 2026 This one. The home page is a book you can flip through: a leather cover, an old-style map inside the cover, and a “deal sheet” of tombstone cards, a nod to the acrylic deal toys banks give out when a deal closes.
+- **Version:** v4 Dec 2026 The site became a book you can flip through: a cloth cover, the SEYA picnic blanket as the endpaper, and a “deal sheet” of tombstone cards, a nod to the acrylic deal toys banks give out when a deal closes. It’s still here.
+- **Version:** v5 Dec 2026 This one. A dark page, a green cutting mat with stickers you can drag around, and keyboard keys that spell my name.
 - **Label:** where AI helped
 - **Heading:** Who did what.
 - **Text:** Claude Code wrote all of the code, including the page-turning book, the ⌘K menu, and details I would have missed, like the phone layout, alt text, and night mode. It also drafted the words from my resume and my old site.
@@ -340,12 +388,13 @@ File: `colophon.html`
 - **Heading:** The stack.
 - **Item:** stack HTML, CSS, a little JavaScript. No build step.
 - **Item:** the book CSS 3D transforms. Drag a page, tap it, or use the arrow keys.
+- **Item:** home Drag the stickers. Type my name on your keyboard.
 - **Item:** shortcuts ⌘K or / to jump anywhere
 - **Item:** code Claude Code
-- **Item:** fonts IM Fell English, EB Garamond
+- **Item:** fonts Geist, Geist Mono
 - **Item:** hosting GitHub Pages, on my own domain
 
-## Footer (same on every page except Home)
+## Footer (same on every page except Home and the book)
 
 - **Label:** say hi
 - **Heading:** Say hi.

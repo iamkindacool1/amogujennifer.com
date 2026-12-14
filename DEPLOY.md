@@ -2,7 +2,8 @@
 
 Plain HTML/CSS/JS. No build step. Every page is a file you can open and edit.
 
-    index.html        home: the flip-through book (each page is a <section class="pg">)
+    index.html        home: green cutting mat, stickers, keycaps
+    book.html         the flip-through book (each page is a <section class="pg">)
     experience.html   work (timeline, every job, Recalc, MLT, V2WS, volunteering, school + skills)
     venture.html      SEYA
     notes.html        what I learned at each job, plus books and podcasts
@@ -10,15 +11,17 @@ Plain HTML/CSS/JS. No build step. Every page is a file you can open and edit.
     colophon.html     how this was made
     styles.css        all styling (colors at the top, night mode under [data-theme="night"])
     main.js           day/night toggle, ⌘K quick-jump, copy email, Nashville clock, scroll-in
-    book.js           the page-turning book on the home page
+    book.js           the page-turning book (book.html)
+    home.js           home: drag the stickers, the "You" cursor, type-my-name keycaps
     assets/           SEYA photos, og.jpg (the link preview image). No resume on the site.
     CNAME             tells GitHub Pages which domain this is
 
 Live at https://amogujennifer.com from github.com/iamkindacool1/amogujennifer.com (GitHub Pages, main branch).
 Pushing to main redeploys in about a minute.
 
-v4 (Dec 14 2026): old-map look (IM Fell English + EB Garamond, parchment, sepia), and the home page is a book you flip through
-(leather cover, a hand-drawn chart inside the cover, wax-sealed deal cards). All the words are in COPY.md.
+v5 (Dec 14 2026): dark page, green cutting-mat hero with draggable die-cut stickers,
+keyboard keycaps that spell JENNIFER (type it), Geist font. The v4 book lives at /book.html.
+All the words are in COPY.md. Stickers are inline SVGs in index.html.
 To edit a book page, find its <section class="pg" ...> in index.html. Keep each page's
 content short: every page is a fixed size. To change a job, edit its <article class="job">
 in experience.html and its tombstone in index.html.
